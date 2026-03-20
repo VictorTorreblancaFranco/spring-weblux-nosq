@@ -1,0 +1,7 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://victortorreblancafranco_db_user:0tyygRJ8YqeUeAZA@cluster0.9o20imz.mongodb.net/00_victor_torreblanca?retryWrites=true&w=majority
+
+server:
+  port: 8080

@@ -1,0 +1,6 @@
+ap1\victor\torreblanca\controller\ProductController.class
+ap1\victor\torreblanca\service\ProductService.class
+ap1\victor\torreblanca\service\impl\ProductServiceImpl.class
+ap1\victor\torreblanca\Application.class
+ap1\victor\torreblanca\model\Product.class
+ap1\victor\torreblanca\repository\ProductRepository.class
